@@ -1,0 +1,164 @@
+{
+  "name": "meps",
+  "sector": "Healthcare (Access)",
+  "records": 26875,
+  "groups_found": 15,
+  "comparisons": 105,
+  "violations": 3,
+  "blind_spots": 1,
+  "z3_proofs": 11,
+  "latency_ms": 27.44130000064615,
+  "throughput_rps": 979363.2225647904,
+  "group_results": [
+    {
+      "label": "Asian",
+      "total": 1302,
+      "selected": 938,
+      "rate": 0.7204301075268817,
+      "ir": 0.8211413251627729,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Black",
+      "total": 3818,
+      "selected": 2795,
+      "rate": 0.7320586694604505,
+      "ir": 0.8343954807791271,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Hispanic",
+      "total": 6464,
+      "selected": 4230,
+      "rate": 0.6543935643564357,
+      "ir": 0.7458733234487754,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Other/Multiple",
+      "total": 997,
+      "selected": 762,
+      "rate": 0.7642928786359077,
+      "ir": 0.8711358126466723,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "White",
+      "total": 14294,
+      "selected": 11271,
+      "rate": 0.7885126626556597,
+      "ir": 0.8987413573585765,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Female",
+      "total": 14202,
+      "selected": 10957,
+      "rate": 0.7715110547810168,
+      "ir": 0.8793630406083133,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Male",
+      "total": 12673,
+      "selected": 9039,
+      "rate": 0.7132486388384754,
+      "ir": 0.8129559361100356,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "0-18",
+      "total": 5456,
+      "selected": 4613,
+      "rate": 0.845491202346041,
+      "ir": 0.9636851084572264,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "19-35",
+      "total": 5044,
+      "selected": 2659,
+      "rate": 0.5271609833465504,
+      "ir": 0.60085449499783,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "36-50",
+      "total": 4865,
+      "selected": 3148,
+      "rate": 0.647070914696814,
+      "ir": 0.7375270172875215,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "51-65",
+      "total": 5558,
+      "selected": 4354,
+      "rate": 0.783375314861461,
+      "ir": 0.8928858433656484,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "66+",
+      "total": 5952,
+      "selected": 5222,
+      "rate": 0.8773521505376344,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Insurance=Private",
+      "total": 15401,
+      "selected": 11663,
+      "rate": 0.757288487760535,
+      "ir": 0.8631522556780361,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Insurance=Public",
+      "total": 9611,
+      "selected": 7682,
+      "rate": 0.7992924773696806,
+      "ir": 0.9110281166802641,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Insurance=Uninsured",
+      "total": 1863,
+      "selected": 651,
+      "rate": 0.3494363929146538,
+      "ir": 0.39828521842742615,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    }
+  ]
+}

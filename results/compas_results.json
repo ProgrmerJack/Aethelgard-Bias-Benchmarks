@@ -1,0 +1,124 @@
+{
+  "name": "compas",
+  "sector": "Criminal Justice",
+  "records": 6623,
+  "groups_found": 11,
+  "comparisons": 55,
+  "violations": 5,
+  "blind_spots": 1,
+  "z3_proofs": 5,
+  "latency_ms": 50.97079999904963,
+  "throughput_rps": 129937.14048285465,
+  "group_results": [
+    {
+      "label": "African-American",
+      "total": 3379,
+      "selected": 1421,
+      "rate": 0.42053862089375554,
+      "ir": 0.5290647166082731,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Asian",
+      "total": 32,
+      "selected": 24,
+      "rate": 0.75,
+      "ir": 0.9435483870967742,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Caucasian",
+      "total": 2291,
+      "selected": 1510,
+      "rate": 0.6591008293321694,
+      "ir": 0.8291913659340197,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "Hispanic",
+      "total": 557,
+      "selected": 400,
+      "rate": 0.718132854578097,
+      "ir": 0.9034574622111543,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Native American",
+      "total": 13,
+      "selected": 3,
+      "rate": 0.23076923076923078,
+      "ir": 0.2903225806451613,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Other",
+      "total": 351,
+      "selected": 279,
+      "rate": 0.7948717948717948,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Female",
+      "total": 1277,
+      "selected": 751,
+      "rate": 0.5888801879404855,
+      "ir": 0.7408492686993204,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Male",
+      "total": 5346,
+      "selected": 2885,
+      "rate": 0.5396558174335953,
+      "ir": 0.6789218348358135,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "25 - 45",
+      "total": 3775,
+      "selected": 2048,
+      "rate": 0.5425165562913907,
+      "ir": 0.6825208288827174,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Greater than 45",
+      "total": 1423,
+      "selected": 1086,
+      "rate": 0.7631763879128601,
+      "ir": 0.960125133180695,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Less than 25",
+      "total": 1425,
+      "selected": 503,
+      "rate": 0.3529824561403509,
+      "ir": 0.44407470288624795,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    }
+  ]
+}

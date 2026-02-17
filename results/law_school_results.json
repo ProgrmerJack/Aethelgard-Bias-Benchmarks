@@ -1,0 +1,114 @@
+{
+  "name": "law_school",
+  "sector": "Legal / Education",
+  "records": 1823,
+  "groups_found": 10,
+  "comparisons": 45,
+  "violations": 2,
+  "blind_spots": 2,
+  "z3_proofs": 6,
+  "latency_ms": 15.122700002393685,
+  "throughput_rps": 120547.25675385003,
+  "group_results": [
+    {
+      "label": "American Indian",
+      "total": 13,
+      "selected": 1,
+      "rate": 0.07692307692307693,
+      "ir": 0.12466843501326261,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Asian",
+      "total": 88,
+      "selected": 27,
+      "rate": 0.3068181818181818,
+      "ir": 0.4972570532915361,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Black",
+      "total": 207,
+      "selected": 39,
+      "rate": 0.18840579710144928,
+      "ir": 0.3053473263368316,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Hispanic",
+      "total": 43,
+      "selected": 14,
+      "rate": 0.32558139534883723,
+      "ir": 0.5276663993584604,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Mexican American",
+      "total": 22,
+      "selected": 5,
+      "rate": 0.22727272727272727,
+      "ir": 0.3683385579937304,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Other",
+      "total": 63,
+      "selected": 15,
+      "rate": 0.23809523809523808,
+      "ir": 0.38587848932676516,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Puerto Rican",
+      "total": 24,
+      "selected": 12,
+      "rate": 0.5,
+      "ir": 0.8103448275862069,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "White",
+      "total": 1363,
+      "selected": 841,
+      "rate": 0.6170212765957447,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Female",
+      "total": 999,
+      "selected": 537,
+      "rate": 0.5375375375375375,
+      "ir": 0.8711815263539401,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "Male",
+      "total": 824,
+      "selected": 417,
+      "rate": 0.5060679611650486,
+      "ir": 0.8201791094743891,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    }
+  ]
+}

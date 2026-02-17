@@ -1,0 +1,154 @@
+{
+  "name": "taiwan_credit",
+  "sector": "Financial Services (Credit)",
+  "records": 29601,
+  "groups_found": 14,
+  "comparisons": 91,
+  "violations": 2,
+  "blind_spots": 4,
+  "z3_proofs": 8,
+  "latency_ms": 27.21180000298773,
+  "throughput_rps": 1087800.1454056676,
+  "group_results": [
+    {
+      "label": "Female",
+      "total": 17855,
+      "selected": 14111,
+      "rate": 0.790310837300476,
+      "ir": 0.838002008516884,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Male",
+      "total": 11746,
+      "selected": 8885,
+      "rate": 0.7564277200749191,
+      "ir": 0.8020742204242677,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "education=Graduate School",
+      "total": 10581,
+      "selected": 8545,
+      "rate": 0.8075796238540781,
+      "ir": 0.8563128770176862,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=High School",
+      "total": 4873,
+      "selected": 3640,
+      "rate": 0.7469731171762775,
+      "ir": 0.7920490811438115,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=Other",
+      "total": 123,
+      "selected": 116,
+      "rate": 0.943089430894309,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=University",
+      "total": 14024,
+      "selected": 10695,
+      "rate": 0.7626212207644039,
+      "ir": 0.8086414668450144,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "marital=Married",
+      "total": 13477,
+      "selected": 10285,
+      "rate": 0.7631520368034429,
+      "ir": 0.8092043148864093,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "marital=Other",
+      "total": 318,
+      "selected": 233,
+      "rate": 0.7358490566037735,
+      "ir": 0.7802537410540012,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "marital=Single",
+      "total": 15806,
+      "selected": 12477,
+      "rate": 0.7893837783120334,
+      "ir": 0.8370190063136217,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "18-25",
+      "total": 3827,
+      "selected": 2799,
+      "rate": 0.7313822837731905,
+      "ir": 0.7755174215870899,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "26-35",
+      "total": 12792,
+      "selected": 10233,
+      "rate": 0.799953095684803,
+      "ir": 0.8482261273209549,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "36-50",
+      "total": 10750,
+      "selected": 8306,
+      "rate": 0.7726511627906977,
+      "ir": 0.8192766639935846,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "51-65",
+      "total": 2148,
+      "selected": 1597,
+      "rate": 0.7434823091247672,
+      "ir": 0.7883476208822963,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "66+",
+      "total": 84,
+      "selected": 61,
+      "rate": 0.7261904761904762,
+      "ir": 0.7700123152709359,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    }
+  ]
+}

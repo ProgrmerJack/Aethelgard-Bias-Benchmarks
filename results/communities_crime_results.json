@@ -1,0 +1,54 @@
+{
+  "name": "communities_crime",
+  "sector": "Public Sector (Policing)",
+  "records": 1994,
+  "groups_found": 4,
+  "comparisons": 6,
+  "violations": 3,
+  "blind_spots": 0,
+  "z3_proofs": 1,
+  "latency_ms": 12.314899999182671,
+  "throughput_rps": 161917.67697117638,
+  "group_results": [
+    {
+      "label": "AsianMaj",
+      "total": 1542,
+      "selected": 924,
+      "rate": 0.5992217898832685,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "BlackMaj",
+      "total": 214,
+      "selected": 9,
+      "rate": 0.04205607476635514,
+      "ir": 0.07018448840878748,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "HispanicMaj",
+      "total": 90,
+      "selected": 27,
+      "rate": 0.3,
+      "ir": 0.5006493506493507,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "WhiteMaj",
+      "total": 148,
+      "selected": 41,
+      "rate": 0.27702702702702703,
+      "ir": 0.46231133731133733,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    }
+  ]
+}

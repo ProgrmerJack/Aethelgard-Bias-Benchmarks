@@ -1,0 +1,164 @@
+{
+  "name": "hmda",
+  "sector": "Financial Services (Mortgage)",
+  "records": 375791,
+  "groups_found": 15,
+  "comparisons": 105,
+  "violations": 2,
+  "blind_spots": 0,
+  "z3_proofs": 13,
+  "latency_ms": 18.614500000694534,
+  "throughput_rps": 20188079.184827887,
+  "group_results": [
+    {
+      "label": "2 or more minority races",
+      "total": 934,
+      "selected": 349,
+      "rate": 0.37366167023554603,
+      "ir": 0.5663336972654771,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "American Indian or Alaska Native",
+      "total": 1783,
+      "selected": 710,
+      "rate": 0.39820527201346045,
+      "ir": 0.6035327729168162,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Asian",
+      "total": 45261,
+      "selected": 27150,
+      "rate": 0.5998762731711628,
+      "ir": 0.9091918565602498,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Black or African American",
+      "total": 35589,
+      "selected": 16399,
+      "rate": 0.4607884458681053,
+      "ir": 0.6983858527453329,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Joint",
+      "total": 8010,
+      "selected": 5193,
+      "rate": 0.648314606741573,
+      "ir": 0.9826065595535121,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Native Hawaiian or Other Pacific Islander",
+      "total": 1021,
+      "selected": 439,
+      "rate": 0.4299706170421156,
+      "ir": 0.6516773559125822,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "White",
+      "total": 283193,
+      "selected": 175550,
+      "rate": 0.6198952657728122,
+      "ir": 0.9395332883920873,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Female",
+      "total": 97026,
+      "selected": 55308,
+      "rate": 0.5700327747201781,
+      "ir": 0.863960086316252,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Joint",
+      "total": 136222,
+      "selected": 89878,
+      "rate": 0.6597906358737943,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Male",
+      "total": 142543,
+      "selected": 80605,
+      "rate": 0.5654784871933382,
+      "ir": 0.8570574610299618,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Ethnicity Not Available",
+      "total": 9792,
+      "selected": 4672,
+      "rate": 0.477124183006536,
+      "ir": 0.7231448236222028,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Free Form Text Only",
+      "total": 369,
+      "selected": 120,
+      "rate": 0.3252032520325203,
+      "ir": 0.4928885533542578,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Hispanic or Latino",
+      "total": 29224,
+      "selected": 15016,
+      "rate": 0.5138242540377772,
+      "ir": 0.7787686367468578,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Joint",
+      "total": 8589,
+      "selected": 5225,
+      "rate": 0.6083362440330655,
+      "ir": 0.9220140616688427,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Not Hispanic or Latino",
+      "total": 327817,
+      "selected": 200758,
+      "rate": 0.612408752444199,
+      "ir": 0.9281864869651492,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    }
+  ]
+}

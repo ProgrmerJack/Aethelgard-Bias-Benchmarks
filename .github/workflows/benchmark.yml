@@ -1,0 +1,57 @@
+name: Benchmark Suite
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    # Weekly benchmark run (Sunday 2am UTC)
+    - cron: '0 2 * * 0'
+  workflow_dispatch:
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Download datasets
+        run: python -c "from datasets.downloader import download_all; download_all()"
+
+      - name: Validate datasets
+        run: |
+          python -c "
+          from datasets.downloader import ALL_DATASETS
+          total = 0
+          for name, meta in ALL_DATASETS.items():
+              df = meta['loader']()
+              n = len(df)
+              total += n
+              print(f'{name}: {n:,} records')
+              assert n > 0, f'{name} returned empty DataFrame'
+              assert meta['outcome_col'] in df.columns, f'{name} missing outcome column'
+              for col in meta['protected_cols']:
+                  assert col in df.columns, f'{name} missing protected column: {col}'
+          print(f'Total: {total:,} records across {len(ALL_DATASETS)} datasets')
+          assert total > 600000, f'Expected >600K records, got {total}'
+          print('ALL DATASET VALIDATIONS PASSED')
+          "
+
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: benchmark-results
+          path: results/
+          retention-days: 90

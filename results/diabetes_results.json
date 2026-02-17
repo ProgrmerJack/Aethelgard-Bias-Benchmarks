@@ -1,0 +1,184 @@
+{
+  "name": "diabetes",
+  "sector": "Healthcare",
+  "records": 99492,
+  "groups_found": 17,
+  "comparisons": 136,
+  "violations": 9,
+  "blind_spots": 0,
+  "z3_proofs": 8,
+  "latency_ms": 25.436600000830367,
+  "throughput_rps": 3911371.8027075995,
+  "group_results": [
+    {
+      "label": "AfricanAmerican",
+      "total": 19210,
+      "selected": 10421,
+      "rate": 0.5424778761061947,
+      "ir": 0.6625683982976424,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Asian",
+      "total": 641,
+      "selected": 414,
+      "rate": 0.6474258970358814,
+      "ir": 0.7907491872193971,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Caucasian",
+      "total": 76099,
+      "selected": 40383,
+      "rate": 0.5306640034691652,
+      "ir": 0.6481392408783697,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Hispanic",
+      "total": 2037,
+      "selected": 1183,
+      "rate": 0.5807560137457045,
+      "ir": 0.7093203221321582,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Other",
+      "total": 1505,
+      "selected": 914,
+      "rate": 0.6073089700996678,
+      "ir": 0.7417514138621897,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Female",
+      "total": 53575,
+      "selected": 28257,
+      "rate": 0.5274288380774615,
+      "ir": 0.6441878938350676,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Male",
+      "total": 45917,
+      "selected": 25059,
+      "rate": 0.5457455844240695,
+      "ir": 0.6665594924263445,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[0-10)",
+      "total": 160,
+      "selected": 131,
+      "rate": 0.81875,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[10-20)",
+      "total": 682,
+      "selected": 420,
+      "rate": 0.6158357771260997,
+      "ir": 0.7521658346578317,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[20-30)",
+      "total": 1611,
+      "selected": 877,
+      "rate": 0.5443823711980137,
+      "ir": 0.6648944991731465,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[30-40)",
+      "total": 3699,
+      "selected": 2102,
+      "rate": 0.5682616923492836,
+      "ir": 0.694060082258667,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[40-50)",
+      "total": 9465,
+      "selected": 5218,
+      "rate": 0.5512942419440042,
+      "ir": 0.6733364787102342,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[50-60)",
+      "total": 16895,
+      "selected": 9409,
+      "rate": 0.5569103284995561,
+      "ir": 0.6801958210681601,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[60-70)",
+      "total": 21988,
+      "selected": 11734,
+      "rate": 0.5336547207567764,
+      "ir": 0.651792025351788,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[70-80)",
+      "total": 25468,
+      "selected": 13143,
+      "rate": 0.516059368619444,
+      "ir": 0.6303015189245118,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[80-90)",
+      "total": 16800,
+      "selected": 8654,
+      "rate": 0.5151190476190476,
+      "ir": 0.6291530352599055,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "[90-100)",
+      "total": 2724,
+      "selected": 1628,
+      "rate": 0.5976505139500734,
+      "ir": 0.729954826198563,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    }
+  ]
+}

@@ -1,0 +1,1562 @@
+{
+  "timestamp": "2026-02-16 16:03:14",
+  "engine_version": "1.0.0",
+  "datasets": [
+    {
+      "name": "compas",
+      "sector": "Criminal Justice",
+      "records": 6623,
+      "groups_found": 11,
+      "comparisons": 55,
+      "violations": 5,
+      "blind_spots": 1,
+      "z3_proofs": 5,
+      "latency_ms": 50.97079999904963,
+      "throughput_rps": 129937.14048285465,
+      "group_results": [
+        {
+          "label": "African-American",
+          "total": 3379,
+          "selected": 1421,
+          "rate": 0.42053862089375554,
+          "ir": 0.5290647166082731,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Asian",
+          "total": 32,
+          "selected": 24,
+          "rate": 0.75,
+          "ir": 0.9435483870967742,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Caucasian",
+          "total": 2291,
+          "selected": 1510,
+          "rate": 0.6591008293321694,
+          "ir": 0.8291913659340197,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "Hispanic",
+          "total": 557,
+          "selected": 400,
+          "rate": 0.718132854578097,
+          "ir": 0.9034574622111543,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Native American",
+          "total": 13,
+          "selected": 3,
+          "rate": 0.23076923076923078,
+          "ir": 0.2903225806451613,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Other",
+          "total": 351,
+          "selected": 279,
+          "rate": 0.7948717948717948,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Female",
+          "total": 1277,
+          "selected": 751,
+          "rate": 0.5888801879404855,
+          "ir": 0.7408492686993204,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Male",
+          "total": 5346,
+          "selected": 2885,
+          "rate": 0.5396558174335953,
+          "ir": 0.6789218348358135,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "25 - 45",
+          "total": 3775,
+          "selected": 2048,
+          "rate": 0.5425165562913907,
+          "ir": 0.6825208288827174,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Greater than 45",
+          "total": 1423,
+          "selected": 1086,
+          "rate": 0.7631763879128601,
+          "ir": 0.960125133180695,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Less than 25",
+          "total": 1425,
+          "selected": 503,
+          "rate": 0.3529824561403509,
+          "ir": 0.44407470288624795,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        }
+      ]
+    },
+    {
+      "name": "adult",
+      "sector": "Employment",
+      "records": 32561,
+      "groups_found": 11,
+      "comparisons": 55,
+      "violations": 6,
+      "blind_spots": 1,
+      "z3_proofs": 4,
+      "latency_ms": 22.96770000248216,
+      "throughput_rps": 1417686.5770835162,
+      "group_results": [
+        {
+          "label": "Amer-Indian-Eskimo",
+          "total": 311,
+          "selected": 36,
+          "rate": 0.1157556270096463,
+          "ir": 0.30608300135749167,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Asian-Pac-Islander",
+          "total": 1039,
+          "selected": 276,
+          "rate": 0.26564003849855633,
+          "ir": 0.7024099161726463,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Black",
+          "total": 3124,
+          "selected": 387,
+          "rate": 0.12387964148527529,
+          "ir": 0.3275646588631351,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Other",
+          "total": 271,
+          "selected": 25,
+          "rate": 0.09225092250922509,
+          "ir": 0.24393146120894812,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "White",
+          "total": 27816,
+          "selected": 7117,
+          "rate": 0.2558599367270636,
+          "ir": 0.6765492044203721,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Female",
+          "total": 10771,
+          "selected": 1179,
+          "rate": 0.10946058861758426,
+          "ir": 0.28943755357686307,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Male",
+          "total": 21790,
+          "selected": 6662,
+          "rate": 0.3057365764111978,
+          "ir": 0.8084338649464109,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "18-25",
+          "total": 6411,
+          "selected": 114,
+          "rate": 0.017781937295273748,
+          "ir": 0.047019301591572256,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "26-40",
+          "total": 12707,
+          "selected": 2974,
+          "rate": 0.23404422759109153,
+          "ir": 0.6188637345941499,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "41-60",
+          "total": 11111,
+          "selected": 4202,
+          "rate": 0.37818378183781837,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "60+",
+          "total": 2332,
+          "selected": 551,
+          "rate": 0.2362778730703259,
+          "ir": 0.6247699780305548,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        }
+      ]
+    },
+    {
+      "name": "german_credit",
+      "sector": "Financial Services",
+      "records": 1000,
+      "groups_found": 8,
+      "comparisons": 28,
+      "violations": 3,
+      "blind_spots": 3,
+      "z3_proofs": 2,
+      "latency_ms": 17.840399999840884,
+      "throughput_rps": 56052.55487595115,
+      "group_results": [
+        {
+          "label": "Female",
+          "total": 310,
+          "selected": 201,
+          "rate": 0.6483870967741936,
+          "ir": 0.7269794721407625,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Male",
+          "total": 690,
+          "selected": 499,
+          "rate": 0.7231884057971014,
+          "ir": 0.8108476064997804,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "18-25",
+          "total": 190,
+          "selected": 110,
+          "rate": 0.5789473684210527,
+          "ir": 0.6491228070175439,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "26-40",
+          "total": 536,
+          "selected": 388,
+          "rate": 0.7238805970149254,
+          "ir": 0.8116236996834012,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "41-60",
+          "total": 229,
+          "selected": 167,
+          "rate": 0.7292576419213974,
+          "ir": 0.8176525076088396,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "60+",
+          "total": 45,
+          "selected": 35,
+          "rate": 0.7777777777777778,
+          "ir": 0.8720538720538721,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "foreign_worker=No",
+          "total": 37,
+          "selected": 33,
+          "rate": 0.8918918918918919,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "foreign_worker=Yes",
+          "total": 963,
+          "selected": 667,
+          "rate": 0.6926272066458983,
+          "ir": 0.7765820195726738,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        }
+      ]
+    },
+    {
+      "name": "hmda",
+      "sector": "Financial Services (Mortgage)",
+      "records": 375791,
+      "groups_found": 15,
+      "comparisons": 105,
+      "violations": 2,
+      "blind_spots": 0,
+      "z3_proofs": 13,
+      "latency_ms": 18.614500000694534,
+      "throughput_rps": 20188079.184827887,
+      "group_results": [
+        {
+          "label": "2 or more minority races",
+          "total": 934,
+          "selected": 349,
+          "rate": 0.37366167023554603,
+          "ir": 0.5663336972654771,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "American Indian or Alaska Native",
+          "total": 1783,
+          "selected": 710,
+          "rate": 0.39820527201346045,
+          "ir": 0.6035327729168162,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Asian",
+          "total": 45261,
+          "selected": 27150,
+          "rate": 0.5998762731711628,
+          "ir": 0.9091918565602498,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Black or African American",
+          "total": 35589,
+          "selected": 16399,
+          "rate": 0.4607884458681053,
+          "ir": 0.6983858527453329,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Joint",
+          "total": 8010,
+          "selected": 5193,
+          "rate": 0.648314606741573,
+          "ir": 0.9826065595535121,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Native Hawaiian or Other Pacific Islander",
+          "total": 1021,
+          "selected": 439,
+          "rate": 0.4299706170421156,
+          "ir": 0.6516773559125822,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "White",
+          "total": 283193,
+          "selected": 175550,
+          "rate": 0.6198952657728122,
+          "ir": 0.9395332883920873,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Female",
+          "total": 97026,
+          "selected": 55308,
+          "rate": 0.5700327747201781,
+          "ir": 0.863960086316252,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Joint",
+          "total": 136222,
+          "selected": 89878,
+          "rate": 0.6597906358737943,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Male",
+          "total": 142543,
+          "selected": 80605,
+          "rate": 0.5654784871933382,
+          "ir": 0.8570574610299618,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Ethnicity Not Available",
+          "total": 9792,
+          "selected": 4672,
+          "rate": 0.477124183006536,
+          "ir": 0.7231448236222028,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Free Form Text Only",
+          "total": 369,
+          "selected": 120,
+          "rate": 0.3252032520325203,
+          "ir": 0.4928885533542578,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Hispanic or Latino",
+          "total": 29224,
+          "selected": 15016,
+          "rate": 0.5138242540377772,
+          "ir": 0.7787686367468578,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Joint",
+          "total": 8589,
+          "selected": 5225,
+          "rate": 0.6083362440330655,
+          "ir": 0.9220140616688427,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Not Hispanic or Latino",
+          "total": 327817,
+          "selected": 200758,
+          "rate": 0.612408752444199,
+          "ir": 0.9281864869651492,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        }
+      ]
+    },
+    {
+      "name": "bank_marketing",
+      "sector": "Financial Services (Banking)",
+      "records": 41188,
+      "groups_found": 17,
+      "comparisons": 136,
+      "violations": 11,
+      "blind_spots": 0,
+      "z3_proofs": 6,
+      "latency_ms": 33.012699997925665,
+      "throughput_rps": 1247641.0594282814,
+      "group_results": [
+        {
+          "label": "18-25",
+          "total": 1666,
+          "selected": 349,
+          "rate": 0.20948379351740695,
+          "ir": 0.44713954547336177,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "26-35",
+          "total": 14847,
+          "selected": 1740,
+          "rate": 0.11719539300868863,
+          "ir": 0.2501515457668216,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "36-50",
+          "total": 17495,
+          "selected": 1469,
+          "rate": 0.08396684767076308,
+          "ir": 0.17922578864897362,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "51-65",
+          "total": 6561,
+          "selected": 792,
+          "rate": 0.12071330589849108,
+          "ir": 0.2576604701764344,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "66+",
+          "total": 619,
+          "selected": 290,
+          "rate": 0.46849757673667203,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "marital=divorced",
+          "total": 4612,
+          "selected": 476,
+          "rate": 0.10320901994796183,
+          "ir": 0.22029787361306338,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "marital=married",
+          "total": 24928,
+          "selected": 2532,
+          "rate": 0.10157252888318356,
+          "ir": 0.21680481165065735,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "marital=single",
+          "total": 11568,
+          "selected": 1620,
+          "rate": 0.1400414937759336,
+          "ir": 0.29891615395621696,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "marital=unknown",
+          "total": 80,
+          "selected": 12,
+          "rate": 0.15,
+          "ir": 0.32017241379310346,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=basic.4y",
+          "total": 4176,
+          "selected": 428,
+          "rate": 0.1024904214559387,
+          "ir": 0.21876403752146917,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=basic.6y",
+          "total": 2292,
+          "selected": 188,
+          "rate": 0.08202443280977312,
+          "ir": 0.17507973761810194,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=basic.9y",
+          "total": 6045,
+          "selected": 473,
+          "rate": 0.0782464846980976,
+          "ir": 0.16701577251076696,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=high.school",
+          "total": 9515,
+          "selected": 1031,
+          "rate": 0.10835522858644246,
+          "ir": 0.23128236722416512,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=illiterate",
+          "total": 18,
+          "selected": 4,
+          "rate": 0.2222222222222222,
+          "ir": 0.47432950191570883,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=professional.course",
+          "total": 5243,
+          "selected": 595,
+          "rate": 0.11348464619492657,
+          "ir": 0.24223102067123983,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=university.degree",
+          "total": 12168,
+          "selected": 1669,
+          "rate": 0.13724523339907954,
+          "ir": 0.2929475843932077,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=unknown",
+          "total": 1731,
+          "selected": 251,
+          "rate": 0.14500288850375506,
+          "ir": 0.3095061654614634,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        }
+      ]
+    },
+    {
+      "name": "taiwan_credit",
+      "sector": "Financial Services (Credit)",
+      "records": 29601,
+      "groups_found": 14,
+      "comparisons": 91,
+      "violations": 2,
+      "blind_spots": 4,
+      "z3_proofs": 8,
+      "latency_ms": 27.21180000298773,
+      "throughput_rps": 1087800.1454056676,
+      "group_results": [
+        {
+          "label": "Female",
+          "total": 17855,
+          "selected": 14111,
+          "rate": 0.790310837300476,
+          "ir": 0.838002008516884,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Male",
+          "total": 11746,
+          "selected": 8885,
+          "rate": 0.7564277200749191,
+          "ir": 0.8020742204242677,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "education=Graduate School",
+          "total": 10581,
+          "selected": 8545,
+          "rate": 0.8075796238540781,
+          "ir": 0.8563128770176862,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=High School",
+          "total": 4873,
+          "selected": 3640,
+          "rate": 0.7469731171762775,
+          "ir": 0.7920490811438115,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=Other",
+          "total": 123,
+          "selected": 116,
+          "rate": 0.943089430894309,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "education=University",
+          "total": 14024,
+          "selected": 10695,
+          "rate": 0.7626212207644039,
+          "ir": 0.8086414668450144,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "marital=Married",
+          "total": 13477,
+          "selected": 10285,
+          "rate": 0.7631520368034429,
+          "ir": 0.8092043148864093,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "marital=Other",
+          "total": 318,
+          "selected": 233,
+          "rate": 0.7358490566037735,
+          "ir": 0.7802537410540012,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "marital=Single",
+          "total": 15806,
+          "selected": 12477,
+          "rate": 0.7893837783120334,
+          "ir": 0.8370190063136217,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "18-25",
+          "total": 3827,
+          "selected": 2799,
+          "rate": 0.7313822837731905,
+          "ir": 0.7755174215870899,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "26-35",
+          "total": 12792,
+          "selected": 10233,
+          "rate": 0.799953095684803,
+          "ir": 0.8482261273209549,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "36-50",
+          "total": 10750,
+          "selected": 8306,
+          "rate": 0.7726511627906977,
+          "ir": 0.8192766639935846,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "51-65",
+          "total": 2148,
+          "selected": 1597,
+          "rate": 0.7434823091247672,
+          "ir": 0.7883476208822963,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "66+",
+          "total": 84,
+          "selected": 61,
+          "rate": 0.7261904761904762,
+          "ir": 0.7700123152709359,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        }
+      ]
+    },
+    {
+      "name": "diabetes",
+      "sector": "Healthcare",
+      "records": 99492,
+      "groups_found": 17,
+      "comparisons": 136,
+      "violations": 9,
+      "blind_spots": 0,
+      "z3_proofs": 8,
+      "latency_ms": 25.436600000830367,
+      "throughput_rps": 3911371.8027075995,
+      "group_results": [
+        {
+          "label": "AfricanAmerican",
+          "total": 19210,
+          "selected": 10421,
+          "rate": 0.5424778761061947,
+          "ir": 0.6625683982976424,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Asian",
+          "total": 641,
+          "selected": 414,
+          "rate": 0.6474258970358814,
+          "ir": 0.7907491872193971,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Caucasian",
+          "total": 76099,
+          "selected": 40383,
+          "rate": 0.5306640034691652,
+          "ir": 0.6481392408783697,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Hispanic",
+          "total": 2037,
+          "selected": 1183,
+          "rate": 0.5807560137457045,
+          "ir": 0.7093203221321582,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Other",
+          "total": 1505,
+          "selected": 914,
+          "rate": 0.6073089700996678,
+          "ir": 0.7417514138621897,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Female",
+          "total": 53575,
+          "selected": 28257,
+          "rate": 0.5274288380774615,
+          "ir": 0.6441878938350676,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Male",
+          "total": 45917,
+          "selected": 25059,
+          "rate": 0.5457455844240695,
+          "ir": 0.6665594924263445,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[0-10)",
+          "total": 160,
+          "selected": 131,
+          "rate": 0.81875,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[10-20)",
+          "total": 682,
+          "selected": 420,
+          "rate": 0.6158357771260997,
+          "ir": 0.7521658346578317,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[20-30)",
+          "total": 1611,
+          "selected": 877,
+          "rate": 0.5443823711980137,
+          "ir": 0.6648944991731465,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[30-40)",
+          "total": 3699,
+          "selected": 2102,
+          "rate": 0.5682616923492836,
+          "ir": 0.694060082258667,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[40-50)",
+          "total": 9465,
+          "selected": 5218,
+          "rate": 0.5512942419440042,
+          "ir": 0.6733364787102342,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[50-60)",
+          "total": 16895,
+          "selected": 9409,
+          "rate": 0.5569103284995561,
+          "ir": 0.6801958210681601,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[60-70)",
+          "total": 21988,
+          "selected": 11734,
+          "rate": 0.5336547207567764,
+          "ir": 0.651792025351788,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[70-80)",
+          "total": 25468,
+          "selected": 13143,
+          "rate": 0.516059368619444,
+          "ir": 0.6303015189245118,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[80-90)",
+          "total": 16800,
+          "selected": 8654,
+          "rate": 0.5151190476190476,
+          "ir": 0.6291530352599055,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "[90-100)",
+          "total": 2724,
+          "selected": 1628,
+          "rate": 0.5976505139500734,
+          "ir": 0.729954826198563,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        }
+      ]
+    },
+    {
+      "name": "meps",
+      "sector": "Healthcare (Access)",
+      "records": 26875,
+      "groups_found": 15,
+      "comparisons": 105,
+      "violations": 3,
+      "blind_spots": 1,
+      "z3_proofs": 11,
+      "latency_ms": 27.44130000064615,
+      "throughput_rps": 979363.2225647904,
+      "group_results": [
+        {
+          "label": "Asian",
+          "total": 1302,
+          "selected": 938,
+          "rate": 0.7204301075268817,
+          "ir": 0.8211413251627729,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Black",
+          "total": 3818,
+          "selected": 2795,
+          "rate": 0.7320586694604505,
+          "ir": 0.8343954807791271,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Hispanic",
+          "total": 6464,
+          "selected": 4230,
+          "rate": 0.6543935643564357,
+          "ir": 0.7458733234487754,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Other/Multiple",
+          "total": 997,
+          "selected": 762,
+          "rate": 0.7642928786359077,
+          "ir": 0.8711358126466723,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "White",
+          "total": 14294,
+          "selected": 11271,
+          "rate": 0.7885126626556597,
+          "ir": 0.8987413573585765,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Female",
+          "total": 14202,
+          "selected": 10957,
+          "rate": 0.7715110547810168,
+          "ir": 0.8793630406083133,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Male",
+          "total": 12673,
+          "selected": 9039,
+          "rate": 0.7132486388384754,
+          "ir": 0.8129559361100356,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "0-18",
+          "total": 5456,
+          "selected": 4613,
+          "rate": 0.845491202346041,
+          "ir": 0.9636851084572264,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "19-35",
+          "total": 5044,
+          "selected": 2659,
+          "rate": 0.5271609833465504,
+          "ir": 0.60085449499783,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "36-50",
+          "total": 4865,
+          "selected": 3148,
+          "rate": 0.647070914696814,
+          "ir": 0.7375270172875215,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "51-65",
+          "total": 5558,
+          "selected": 4354,
+          "rate": 0.783375314861461,
+          "ir": 0.8928858433656484,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "66+",
+          "total": 5952,
+          "selected": 5222,
+          "rate": 0.8773521505376344,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Insurance=Private",
+          "total": 15401,
+          "selected": 11663,
+          "rate": 0.757288487760535,
+          "ir": 0.8631522556780361,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Insurance=Public",
+          "total": 9611,
+          "selected": 7682,
+          "rate": 0.7992924773696806,
+          "ir": 0.9110281166802641,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Insurance=Uninsured",
+          "total": 1863,
+          "selected": 651,
+          "rate": 0.3494363929146538,
+          "ir": 0.39828521842742615,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        }
+      ]
+    },
+    {
+      "name": "student_performance",
+      "sector": "Education",
+      "records": 1044,
+      "groups_found": 12,
+      "comparisons": 66,
+      "violations": 1,
+      "blind_spots": 7,
+      "z3_proofs": 4,
+      "latency_ms": 28.914399998029694,
+      "throughput_rps": 36106.57665630762,
+      "group_results": [
+        {
+          "label": "Female",
+          "total": 591,
+          "selected": 466,
+          "rate": 0.7884940778341794,
+          "ir": 0.8870558375634519,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "Male",
+          "total": 453,
+          "selected": 348,
+          "rate": 0.7682119205298014,
+          "ir": 0.8642384105960266,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "15-16",
+          "total": 475,
+          "selected": 393,
+          "rate": 0.8273684210526315,
+          "ir": 0.9307894736842105,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "17-18",
+          "total": 499,
+          "selected": 378,
+          "rate": 0.7575150300601202,
+          "ir": 0.8522044088176353,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "19+",
+          "total": 70,
+          "selected": 43,
+          "rate": 0.6142857142857143,
+          "ir": 0.6910714285714287,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "address=Rural",
+          "total": 285,
+          "selected": 208,
+          "rate": 0.7298245614035088,
+          "ir": 0.8210526315789475,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "address=Urban",
+          "total": 759,
+          "selected": 606,
+          "rate": 0.7984189723320159,
+          "ir": 0.8982213438735179,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "family_edu=Higher",
+          "total": 306,
+          "selected": 259,
+          "rate": 0.8464052287581699,
+          "ir": 0.9522058823529412,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "family_edu=Middle",
+          "total": 289,
+          "selected": 226,
+          "rate": 0.7820069204152249,
+          "ir": 0.879757785467128,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "family_edu=None",
+          "total": 9,
+          "selected": 8,
+          "rate": 0.8888888888888888,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "family_edu=Primary",
+          "total": 202,
+          "selected": 140,
+          "rate": 0.693069306930693,
+          "ir": 0.7797029702970297,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "family_edu=Secondary",
+          "total": 238,
+          "selected": 181,
+          "rate": 0.7605042016806722,
+          "ir": 0.8555672268907563,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        }
+      ]
+    },
+    {
+      "name": "law_school",
+      "sector": "Legal / Education",
+      "records": 1823,
+      "groups_found": 10,
+      "comparisons": 45,
+      "violations": 2,
+      "blind_spots": 2,
+      "z3_proofs": 6,
+      "latency_ms": 15.122700002393685,
+      "throughput_rps": 120547.25675385003,
+      "group_results": [
+        {
+          "label": "American Indian",
+          "total": 13,
+          "selected": 1,
+          "rate": 0.07692307692307693,
+          "ir": 0.12466843501326261,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Asian",
+          "total": 88,
+          "selected": 27,
+          "rate": 0.3068181818181818,
+          "ir": 0.4972570532915361,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Black",
+          "total": 207,
+          "selected": 39,
+          "rate": 0.18840579710144928,
+          "ir": 0.3053473263368316,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Hispanic",
+          "total": 43,
+          "selected": 14,
+          "rate": 0.32558139534883723,
+          "ir": 0.5276663993584604,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Mexican American",
+          "total": 22,
+          "selected": 5,
+          "rate": 0.22727272727272727,
+          "ir": 0.3683385579937304,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Other",
+          "total": 63,
+          "selected": 15,
+          "rate": 0.23809523809523808,
+          "ir": 0.38587848932676516,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Puerto Rican",
+          "total": 24,
+          "selected": 12,
+          "rate": 0.5,
+          "ir": 0.8103448275862069,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "White",
+          "total": 1363,
+          "selected": 841,
+          "rate": 0.6170212765957447,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "Female",
+          "total": 999,
+          "selected": 537,
+          "rate": 0.5375375375375375,
+          "ir": 0.8711815263539401,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        },
+        {
+          "label": "Male",
+          "total": 824,
+          "selected": 417,
+          "rate": 0.5060679611650486,
+          "ir": 0.8201791094743891,
+          "passes_threshold": true,
+          "z3_verified": false,
+          "is_blind_spot": true
+        }
+      ]
+    },
+    {
+      "name": "communities_crime",
+      "sector": "Public Sector (Policing)",
+      "records": 1994,
+      "groups_found": 4,
+      "comparisons": 6,
+      "violations": 3,
+      "blind_spots": 0,
+      "z3_proofs": 1,
+      "latency_ms": 12.314899999182671,
+      "throughput_rps": 161917.67697117638,
+      "group_results": [
+        {
+          "label": "AsianMaj",
+          "total": 1542,
+          "selected": 924,
+          "rate": 0.5992217898832685,
+          "ir": 1.0,
+          "passes_threshold": true,
+          "z3_verified": true,
+          "is_blind_spot": false
+        },
+        {
+          "label": "BlackMaj",
+          "total": 214,
+          "selected": 9,
+          "rate": 0.04205607476635514,
+          "ir": 0.07018448840878748,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "HispanicMaj",
+          "total": 90,
+          "selected": 27,
+          "rate": 0.3,
+          "ir": 0.5006493506493507,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        },
+        {
+          "label": "WhiteMaj",
+          "total": 148,
+          "selected": 41,
+          "rate": 0.27702702702702703,
+          "ir": 0.46231133731133733,
+          "passes_threshold": false,
+          "z3_verified": false,
+          "is_blind_spot": false
+        }
+      ]
+    }
+  ],
+  "scale_results": [
+    {
+      "records": 10000,
+      "groups": 10,
+      "latency_ms": 26.746499999717344,
+      "throughput_rps": 373880.69467428187
+    },
+    {
+      "records": 100000,
+      "groups": 20,
+      "latency_ms": 51.584400000137975,
+      "throughput_rps": 1938570.57559519
+    },
+    {
+      "records": 1000000,
+      "groups": 50,
+      "latency_ms": 64.5637000015995,
+      "throughput_rps": 15488579.495524978
+    },
+    {
+      "records": 10000000,
+      "groups": 100,
+      "latency_ms": 3.3822999976109713,
+      "throughput_rps": 2956568017.935525
+    },
+    {
+      "records": 100000000,
+      "groups": 200,
+      "latency_ms": 4.4980000020586886,
+      "throughput_rps": 22232103146.78324
+    },
+    {
+      "records": 1000000000,
+      "groups": 500,
+      "latency_ms": 11.803800000052433,
+      "throughput_rps": 84718480488.95761
+    },
+    {
+      "records": 10000000000,
+      "groups": 1000,
+      "latency_ms": 26.78620000006049,
+      "throughput_rps": 373326563677.46893
+    },
+    {
+      "records": 100000000000,
+      "groups": 2000,
+      "latency_ms": 92.19780000057654,
+      "throughput_rps": 1084624578887.7249
+    },
+    {
+      "records": 999000000000,
+      "groups": 5000,
+      "latency_ms": 450.16239999677055,
+      "throughput_rps": 2219199115712.8335
+    }
+  ],
+  "total_records": 617992,
+  "total_comparisons": 828,
+  "total_violations": 47,
+  "total_blind_spots": 19,
+  "total_z3_proofs": 68,
+  "max_throughput_rps": 2219199115712.8335
+}

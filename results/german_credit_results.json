@@ -1,0 +1,94 @@
+{
+  "name": "german_credit",
+  "sector": "Financial Services",
+  "records": 1000,
+  "groups_found": 8,
+  "comparisons": 28,
+  "violations": 3,
+  "blind_spots": 3,
+  "z3_proofs": 2,
+  "latency_ms": 17.840399999840884,
+  "throughput_rps": 56052.55487595115,
+  "group_results": [
+    {
+      "label": "Female",
+      "total": 310,
+      "selected": 201,
+      "rate": 0.6483870967741936,
+      "ir": 0.7269794721407625,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Male",
+      "total": 690,
+      "selected": 499,
+      "rate": 0.7231884057971014,
+      "ir": 0.8108476064997804,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "18-25",
+      "total": 190,
+      "selected": 110,
+      "rate": 0.5789473684210527,
+      "ir": 0.6491228070175439,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "26-40",
+      "total": 536,
+      "selected": 388,
+      "rate": 0.7238805970149254,
+      "ir": 0.8116236996834012,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "41-60",
+      "total": 229,
+      "selected": 167,
+      "rate": 0.7292576419213974,
+      "ir": 0.8176525076088396,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "60+",
+      "total": 45,
+      "selected": 35,
+      "rate": 0.7777777777777778,
+      "ir": 0.8720538720538721,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "foreign_worker=No",
+      "total": 37,
+      "selected": 33,
+      "rate": 0.8918918918918919,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "foreign_worker=Yes",
+      "total": 963,
+      "selected": 667,
+      "rate": 0.6926272066458983,
+      "ir": 0.7765820195726738,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    }
+  ]
+}

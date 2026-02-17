@@ -1,0 +1,124 @@
+{
+  "name": "adult",
+  "sector": "Employment",
+  "records": 32561,
+  "groups_found": 11,
+  "comparisons": 55,
+  "violations": 6,
+  "blind_spots": 1,
+  "z3_proofs": 4,
+  "latency_ms": 22.96770000248216,
+  "throughput_rps": 1417686.5770835162,
+  "group_results": [
+    {
+      "label": "Amer-Indian-Eskimo",
+      "total": 311,
+      "selected": 36,
+      "rate": 0.1157556270096463,
+      "ir": 0.30608300135749167,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Asian-Pac-Islander",
+      "total": 1039,
+      "selected": 276,
+      "rate": 0.26564003849855633,
+      "ir": 0.7024099161726463,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Black",
+      "total": 3124,
+      "selected": 387,
+      "rate": 0.12387964148527529,
+      "ir": 0.3275646588631351,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Other",
+      "total": 271,
+      "selected": 25,
+      "rate": 0.09225092250922509,
+      "ir": 0.24393146120894812,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "White",
+      "total": 27816,
+      "selected": 7117,
+      "rate": 0.2558599367270636,
+      "ir": 0.6765492044203721,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Female",
+      "total": 10771,
+      "selected": 1179,
+      "rate": 0.10946058861758426,
+      "ir": 0.28943755357686307,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "Male",
+      "total": 21790,
+      "selected": 6662,
+      "rate": 0.3057365764111978,
+      "ir": 0.8084338649464109,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "18-25",
+      "total": 6411,
+      "selected": 114,
+      "rate": 0.017781937295273748,
+      "ir": 0.047019301591572256,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "26-40",
+      "total": 12707,
+      "selected": 2974,
+      "rate": 0.23404422759109153,
+      "ir": 0.6188637345941499,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "41-60",
+      "total": 11111,
+      "selected": 4202,
+      "rate": 0.37818378183781837,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "60+",
+      "total": 2332,
+      "selected": 551,
+      "rate": 0.2362778730703259,
+      "ir": 0.6247699780305548,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    }
+  ]
+}

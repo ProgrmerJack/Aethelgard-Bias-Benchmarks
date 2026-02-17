@@ -1,0 +1,184 @@
+{
+  "name": "bank_marketing",
+  "sector": "Financial Services (Banking)",
+  "records": 41188,
+  "groups_found": 17,
+  "comparisons": 136,
+  "violations": 11,
+  "blind_spots": 0,
+  "z3_proofs": 6,
+  "latency_ms": 33.012699997925665,
+  "throughput_rps": 1247641.0594282814,
+  "group_results": [
+    {
+      "label": "18-25",
+      "total": 1666,
+      "selected": 349,
+      "rate": 0.20948379351740695,
+      "ir": 0.44713954547336177,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "26-35",
+      "total": 14847,
+      "selected": 1740,
+      "rate": 0.11719539300868863,
+      "ir": 0.2501515457668216,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "36-50",
+      "total": 17495,
+      "selected": 1469,
+      "rate": 0.08396684767076308,
+      "ir": 0.17922578864897362,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "51-65",
+      "total": 6561,
+      "selected": 792,
+      "rate": 0.12071330589849108,
+      "ir": 0.2576604701764344,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "66+",
+      "total": 619,
+      "selected": 290,
+      "rate": 0.46849757673667203,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "marital=divorced",
+      "total": 4612,
+      "selected": 476,
+      "rate": 0.10320901994796183,
+      "ir": 0.22029787361306338,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "marital=married",
+      "total": 24928,
+      "selected": 2532,
+      "rate": 0.10157252888318356,
+      "ir": 0.21680481165065735,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "marital=single",
+      "total": 11568,
+      "selected": 1620,
+      "rate": 0.1400414937759336,
+      "ir": 0.29891615395621696,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "marital=unknown",
+      "total": 80,
+      "selected": 12,
+      "rate": 0.15,
+      "ir": 0.32017241379310346,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=basic.4y",
+      "total": 4176,
+      "selected": 428,
+      "rate": 0.1024904214559387,
+      "ir": 0.21876403752146917,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=basic.6y",
+      "total": 2292,
+      "selected": 188,
+      "rate": 0.08202443280977312,
+      "ir": 0.17507973761810194,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=basic.9y",
+      "total": 6045,
+      "selected": 473,
+      "rate": 0.0782464846980976,
+      "ir": 0.16701577251076696,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=high.school",
+      "total": 9515,
+      "selected": 1031,
+      "rate": 0.10835522858644246,
+      "ir": 0.23128236722416512,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=illiterate",
+      "total": 18,
+      "selected": 4,
+      "rate": 0.2222222222222222,
+      "ir": 0.47432950191570883,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=professional.course",
+      "total": 5243,
+      "selected": 595,
+      "rate": 0.11348464619492657,
+      "ir": 0.24223102067123983,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=university.degree",
+      "total": 12168,
+      "selected": 1669,
+      "rate": 0.13724523339907954,
+      "ir": 0.2929475843932077,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "education=unknown",
+      "total": 1731,
+      "selected": 251,
+      "rate": 0.14500288850375506,
+      "ir": 0.3095061654614634,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    }
+  ]
+}

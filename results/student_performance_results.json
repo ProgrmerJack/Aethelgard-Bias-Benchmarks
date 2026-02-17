@@ -1,0 +1,134 @@
+{
+  "name": "student_performance",
+  "sector": "Education",
+  "records": 1044,
+  "groups_found": 12,
+  "comparisons": 66,
+  "violations": 1,
+  "blind_spots": 7,
+  "z3_proofs": 4,
+  "latency_ms": 28.914399998029694,
+  "throughput_rps": 36106.57665630762,
+  "group_results": [
+    {
+      "label": "Female",
+      "total": 591,
+      "selected": 466,
+      "rate": 0.7884940778341794,
+      "ir": 0.8870558375634519,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "Male",
+      "total": 453,
+      "selected": 348,
+      "rate": 0.7682119205298014,
+      "ir": 0.8642384105960266,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "15-16",
+      "total": 475,
+      "selected": 393,
+      "rate": 0.8273684210526315,
+      "ir": 0.9307894736842105,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "17-18",
+      "total": 499,
+      "selected": 378,
+      "rate": 0.7575150300601202,
+      "ir": 0.8522044088176353,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "19+",
+      "total": 70,
+      "selected": 43,
+      "rate": 0.6142857142857143,
+      "ir": 0.6910714285714287,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "address=Rural",
+      "total": 285,
+      "selected": 208,
+      "rate": 0.7298245614035088,
+      "ir": 0.8210526315789475,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "address=Urban",
+      "total": 759,
+      "selected": 606,
+      "rate": 0.7984189723320159,
+      "ir": 0.8982213438735179,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "family_edu=Higher",
+      "total": 306,
+      "selected": 259,
+      "rate": 0.8464052287581699,
+      "ir": 0.9522058823529412,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "family_edu=Middle",
+      "total": 289,
+      "selected": 226,
+      "rate": 0.7820069204152249,
+      "ir": 0.879757785467128,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    },
+    {
+      "label": "family_edu=None",
+      "total": 9,
+      "selected": 8,
+      "rate": 0.8888888888888888,
+      "ir": 1.0,
+      "passes_threshold": true,
+      "z3_verified": true,
+      "is_blind_spot": false
+    },
+    {
+      "label": "family_edu=Primary",
+      "total": 202,
+      "selected": 140,
+      "rate": 0.693069306930693,
+      "ir": 0.7797029702970297,
+      "passes_threshold": false,
+      "z3_verified": false,
+      "is_blind_spot": false
+    },
+    {
+      "label": "family_edu=Secondary",
+      "total": 238,
+      "selected": 181,
+      "rate": 0.7605042016806722,
+      "ir": 0.8555672268907563,
+      "passes_threshold": true,
+      "z3_verified": false,
+      "is_blind_spot": true
+    }
+  ]
+}
